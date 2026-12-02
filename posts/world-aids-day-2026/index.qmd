@@ -1,0 +1,15 @@
+---
+title: "World AIDS Day: Shifting from Crisis Response to Quiet Vigilance" 
+author: "Abey Sushan" 
+date: "2026-12-01" 
+description: "Decades of antiretroviral therapy and decentralization have transformed HIV care, yet sustaining those gains requires countering complacency and addressing persistent stigma." 
+categories: [Public Health, Infectious Diseases]
+---
+
+Every December 1, World AIDS Day offers a useful checkpoint on one of modern medicine's most remarkable turnarounds. In less than four decades, HIV shifted from a near-certain fatal diagnosis to a manageable chronic condition. Today, consistent antiretroviral therapy (ART) allows people living with HIV to lead full, healthy lives, while the science behind Undetectable = Untransmittable (U=U) has fundamentally changed both clinical care and prevention.
+  
+From a health systems perspective, particularly in settings like Kerala where decentralized care and early intervention have kept adult prevalence low, this progress is easy to take for granted. Integrated Counselling and Testing Centres (ICTCs), accessible ART clinics, and strong community networks have done the heavy lifting. Yet success creates its own blind spots. When a public health threat recedes from daily headlines, funding priorities drift and routine vigilance can quietly erode.
+  
+The hardest barriers left are rarely biomedical; they are structural and social. Stigma still delays testing, especially among young adults and key populations who worry about confidentiality at local health facilities. Late presentation remains a stubborn reality, turning an easily controlled infection into an avoidable clinical crisis. At the same time, an aging cohort of people on long-term ART brings new clinical demands—managing cardiovascular disease, diabetes, and renal health alongside viral suppression.
+  
+Ending AIDS as a public health threat by 2030 will not happen on autopilot. It requires keeping testing routine and non-judgmental, integrating HIV services seamlessly into comprehensive primary healthcare, and refusing to let familiarity breed complacency. The tools work—our job is ensuring the system stays accessible to everyone who needs them.
